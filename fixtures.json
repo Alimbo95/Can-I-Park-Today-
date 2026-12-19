@@ -1,0 +1,470 @@
+{
+    "updated":  "2026-12-19T17:18:20Z",
+    "source":  "https://www.saracens.com/fixtures-results/",
+    "fixtures":  [
+                     {
+                         "t":  1785943800,
+                         "comp":  "Academy Rugby",
+                         "venue":  "Malvern School",
+                         "home":  "Leicester Tigers",
+                         "away":  "Saracens Men\u0027s Academy",
+                         "score":  "36 - 40"
+                     },
+                     {
+                         "t":  1786798800,
+                         "comp":  "Academy Rugby",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men\u0027s Academy",
+                         "away":  "Yorkshire Rugby Academy U18",
+                         "score":  "43 - 10"
+                     },
+                     {
+                         "t":  1787317200,
+                         "comp":  "Academy Rugby",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men\u0027s Academy",
+                         "away":  "Bristol Bears",
+                         "score":  "29 - 45"
+                     },
+                     {
+                         "t":  1788620400,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Northampton Saints",
+                         "score":  "96 - 42"
+                     },
+                     {
+                         "t":  1789826400,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "Mattioli Woods Welford Road",
+                         "home":  "Leicester Tigers",
+                         "away":  "Saracens Women",
+                         "score":  "00 - 66"
+                     },
+                     {
+                         "t":  1790517600,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Women",
+                         "away":  "Sale Sharks",
+                         "score":  "26 - 12"
+                     },
+                     {
+                         "t":  1790521200,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Mattioli Woods Welford Road",
+                         "home":  "Leicester Tigers",
+                         "away":  "Saracens Men",
+                         "score":  "38 - 40"
+                     },
+                     {
+                         "t":  1790969400,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "Goldington Road",
+                         "home":  "Loughborough Lightning",
+                         "away":  "Saracens Women",
+                         "score":  "05 - 66"
+                     },
+                     {
+                         "t":  1791126000,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Sale Sharks",
+                         "score":  "17-21"
+                     },
+                     {
+                         "t":  1791653400,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Bristol Bears",
+                         "score":  "30-7"
+                     },
+                     {
+                         "t":  1792245600,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Women",
+                         "away":  "Exeter Chiefs",
+                         "score":  "46 - 19"
+                     },
+                     {
+                         "t":  1792258200,
+                         "comp":  "Investec Champions Cup",
+                         "venue":  "Dexcom Stadium",
+                         "home":  "Connacht Rugby",
+                         "away":  "Saracens Men",
+                         "score":  "45 - 36"
+                     },
+                     {
+                         "t":  1792940400,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Twickenham Stoop",
+                         "home":  "Harlequins",
+                         "away":  "Saracens Men",
+                         "score":  "33 - 15"
+                     },
+                     {
+                         "t":  1793458800,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Newcastle Red Bulls",
+                         "score":  "39 - 31"
+                     },
+                     {
+                         "t":  1793469600,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Women",
+                         "away":  "Bristol Bears",
+                         "score":  "42 - 26"
+                     },
+                     {
+                         "t":  1794063600,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Newcastle Red Bulls",
+                         "score":  "54 - 19"
+                     },
+                     {
+                         "t":  1794074400,
+                         "comp":  "JAECOO PWR NEXT GEN CUP",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Women",
+                         "away":  "Trailfinders Women",
+                         "score":  "21 - 22"
+                     },
+                     {
+                         "t":  1794747600,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "Mattioli Woods Welford Road",
+                         "home":  "Leicester Tigers",
+                         "away":  "Saracens Men",
+                         "score":  "17-19"
+                     },
+                     {
+                         "t":  1795262400,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Harlequins",
+                         "score":  "43 - 26"
+                     },
+                     {
+                         "t":  1795352400,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Leicester Tigers",
+                         "score":  "100 - 14"
+                     },
+                     {
+                         "t":  1796479200,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Sale Sharks",
+                         "away":  "Saracens Women",
+                         "score":  "07 - 52"
+                     },
+                     {
+                         "t":  1796491800,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Northampton Saints",
+                         "score":  "31 - 28"
+                     },
+                     {
+                         "t":  1797096600,
+                         "comp":  "Investec Champions Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "La Rochelle",
+                         "score":  "26 - 29"
+                     },
+                     {
+                         "t":  1797174000,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Loughborough Lightning",
+                         "score":  "52 - 26"
+                     },
+                     {
+                         "t":  1797692400,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Kingsholm",
+                         "home":  "Gloucester Rugby",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1797778800,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Gloucester-Hartpury",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1798383900,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Sandy Park",
+                         "home":  "Exeter Chiefs",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1798902000,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Trailfinders Women",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1798902300,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Bath Rugby",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1798981200,
+                         "comp":  "Academy Rugby",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men\u0027s Academy",
+                         "away":  "Harlequins",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1799499600,
+                         "comp":  "Academy Rugby",
+                         "venue":  "Hartpury College",
+                         "home":  "Gloucester Rugby",
+                         "away":  "Saracens Men\u0027s Academy",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1799506800,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Bristol Bears",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1799594100,
+                         "comp":  "Investec Champions Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Lions",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1800100800,
+                         "comp":  "Academy Rugby",
+                         "venue":  "Chippenham RFC",
+                         "home":  "Bath Rugby",
+                         "away":  "Saracens Men\u0027s Academy",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1800111600,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Exeter Chiefs",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1800202500,
+                         "comp":  "Investec Champions Cup",
+                         "venue":  "Stade Ernest Wallon",
+                         "home":  "Stade Toulousain",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1800709200,
+                         "comp":  "Academy Rugby",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men\u0027s Academy",
+                         "away":  "Sale Sharks",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1800716400,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Saracens Women",
+                         "away":  "Harlequins",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Kingston Park",
+                         "home":  "Newcastle Red Bulls",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1801321200,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Leicester Tigers",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1801935000,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "Kingston Park",
+                         "home":  "Newcastle Red Bulls",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1802010600,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Leicester Tigers",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1802529000,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "Franklin\u0027s Gardens",
+                         "home":  "Northampton Saints",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1803135600,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Bristol Bears",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1803740400,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Sale Sharks",
+                         "score":  ""
+                     },
+                     {
+                         "t":  1803740400,
+                         "comp":  "Prem Rugby Cup",
+                         "venue":  "Twickenham Stoop",
+                         "home":  "Harlequins",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Loughborough Lightning",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "HOME",
+                         "home":  "Saracens Women",
+                         "away":  "Harlequins",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "The Showdown 7",
+                         "home":  "Saracens Men",
+                         "away":  "Harlequins",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Trailfinders Women",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Franklin\u0027s Gardens",
+                         "home":  "Northampton Saints",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Leicester Tigers",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "CorpacQ Stadium",
+                         "home":  "Sale Sharks",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Ashton Gate",
+                         "home":  "Bristol Bears",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Exeter Chiefs",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "StoneX Stadium",
+                         "home":  "Saracens Men",
+                         "away":  "Gloucester Rugby",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "Gallagher Prem",
+                         "venue":  "Recreation Ground",
+                         "home":  "Bath Rugby",
+                         "away":  "Saracens Men",
+                         "score":  ""
+                     },
+                     {
+                         "t":  null,
+                         "comp":  "JAECOO Premiership Women\u0027s Rugby",
+                         "venue":  "AWAY",
+                         "home":  "Gloucester-Hartpury",
+                         "away":  "Saracens Women",
+                         "score":  ""
+                     }
+                 ]
+}
