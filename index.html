@@ -38,7 +38,7 @@
         {"@type": "Question", "name": "What time are the StoneX Stadium event-day parking restrictions?",
          "acceptedAnswer": {"@type": "Answer", "text": "Barnet Council's Saracens event-day controlled parking zone is in force from 1pm to 6pm on Saturdays and Sundays when Saracens play at home, and on two other major event days a year."}},
         {"@type": "Question", "name": "Which days count as event days?",
-         "acceptedAnswer": {"@type": "Answer", "text": "This checker treats every Saracens Men and Saracens Women home fixture at StoneX Stadium listed on saracens.com as an event day, to be safe. Academy games are not counted. Street signs show the next event date and always take priority."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "This checker treats every Saracens Men home fixture at StoneX Stadium listed on saracens.com as an event day, to be safe. Saracens Women and academy games are not counted. Street signs show the next event date and always take priority."}},
         {"@type": "Question", "name": "Can my visitors park on match days?",
          "acceptedAnswer": {"@type": "Answer", "text": "Residents and businesses inside the zone can apply to Barnet Council for Saracens event-day visitor permits so guests can use permit holder spaces during the controlled hours."}},
         {"@type": "Question", "name": "Do Saracens away games affect parking in Hendon?",
@@ -62,7 +62,8 @@ a{color:inherit;text-underline-offset:3px}
 button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:48px;min-width:48px;border-radius:14px;background:var(--tile)}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
-.top{display:flex;align-items:center;gap:10px;padding:14px 0 12px}
+.top{display:flex;align-items:center;padding:14px 0 12px}
+.top svg{margin-right:10px;flex:none}
 .top h1{font-size:18px;font-weight:700}
 .top span{margin-left:auto;color:var(--mute);font-size:16px}
 
@@ -71,34 +72,37 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 #answer.yes{background:var(--green)}#answer.no{background:var(--red)}
 #a-day{font-size:20px;font-weight:700;opacity:.95}
 #a-icon{display:block;margin:18px auto 6px;width:84px;height:84px}
-#a-word{font-size:clamp(84px,26vw,128px);font-weight:700;line-height:.95;letter-spacing:-.02em}
-#a-line{font-size:clamp(22px,6vw,28px);font-weight:700;margin-top:10px}
+#a-word{font-size:96px;font-size:clamp(84px,26vw,128px);font-weight:700;line-height:.95;letter-spacing:-.02em}
+#a-line{font-size:24px;font-size:clamp(22px,6vw,28px);font-weight:700;margin-top:10px}
 #a-why{font-size:17px;opacity:.92;margin:8px auto 0;max-width:30ch}
 #back{display:none;margin:18px auto 0;background:rgba(255,255,255,.2);color:#fff;padding:0 22px;font-weight:700}
 #back.show{display:inline-block}
+/* shorter phones such as the iPhone 7 and 8 */
+@media(max-height:700px){#answer{padding:20px 20px 22px}#a-icon{width:60px;height:60px;margin:12px auto 4px}#a-word{font-size:84px}}
 
 /* next no-parking day */
 #next{margin-top:14px;border:2px solid var(--line);border-radius:22px;padding:18px 20px}
 #next .lbl{font-size:16px;color:var(--mute);font-weight:700}
-#next .date{font-size:clamp(26px,7vw,32px);font-weight:700;color:var(--red-d);margin-top:2px}
+#next .date{font-size:28px;font-size:clamp(26px,7vw,32px);font-weight:700;color:var(--red-d);margin-top:2px}
 #next .when{font-size:18px;margin-top:2px}
 
 /* calendar */
 .cal{margin-top:26px}
-.cal-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.cal-head{display:flex;align-items:center;margin-bottom:12px}
 .cal-head h2{font-size:26px;font-weight:700;margin-right:auto}
-.cal-head button{width:52px;display:grid;place-items:center}
+.cal-head button{width:52px;display:grid;place-items:center;margin-left:8px}
 #cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
 #cal .dow{font-size:15px;color:var(--mute);text-align:center;font-weight:700;padding-bottom:2px}
-#cal button{aspect-ratio:1/1;padding:0;font-size:clamp(17px,4.6vw,21px);font-weight:700;border-radius:12px;min-height:0}
+/* square days; the height line is for older iPhones without aspect-ratio */
+#cal button{width:100%;min-width:0;height:calc((100vw - 68px) / 7);max-height:70px;padding:0;font-size:19px;font-size:clamp(17px,4.6vw,21px);font-weight:700;border-radius:12px;min-height:0}
 #cal button.out{background:transparent;color:#b9bec7}
 #cal button.no{background:var(--red);color:#fff}
 #cal button.no.out{opacity:.45}
 #cal button.today{box-shadow:inset 0 0 0 3px var(--ink)}
 #cal button.no.today{box-shadow:inset 0 0 0 3px #fff,0 0 0 3px var(--ink)}
 #cal button.sel:not(.today){outline:3px solid var(--ink);outline-offset:2px}
-.key{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:17px}
-.key i{width:20px;height:20px;border-radius:6px;background:var(--red);flex:none}
+.key{display:flex;align-items:center;margin-top:14px;font-size:17px}
+.key i{width:20px;height:20px;border-radius:6px;background:var(--red);flex:none;margin-right:10px}
 
 /* more information, closed by default */
 .more{margin:34px 0 0;border-top:2px solid var(--line)}
@@ -110,9 +114,10 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var
 .more p,.more li{font-size:17px;color:#333a44}
 .more p{margin:0 0 10px}
 .games{list-style:none;margin:0 0 6px;padding:0}
-.games li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.games li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
 .games li b{white-space:nowrap}
-.games li span{text-align:right}
+.games li span{text-align:right;padding-left:12px}
+@supports (aspect-ratio:1/1){#cal button{height:auto;max-height:none;aspect-ratio:1/1}}
 
 footer{padding:24px 0 36px;font-size:14px;color:var(--mute)}
 footer p{margin:0 0 6px}
@@ -162,7 +167,7 @@ footer p{margin:0 0 6px}
       <p>Barnet Council runs a Saracens event-day controlled parking zone (CPZ) around StoneX Stadium in Hendon and Mill Hill. It's in force from <b>1pm to 6pm</b> on Saturdays and Sundays when Saracens play at home. During those hours only permit holders and visitors with vouchers can park in the marked bays and in "permit holders past this point" roads, and single yellow lines apply too.</p>
 
       <h3>Which games count</h3>
-      <p>To be safe, this page treats every Saracens Men and Saracens Women home game at StoneX Stadium on saracens.com as a no-parking day. Academy games aren't counted. Away games don't affect parking in NW4.</p>
+      <p>To be safe, this page treats every Saracens Men home game at StoneX Stadium on saracens.com as a no-parking day. Not every men's game is an event day, so on some red days the zone may not actually be on: the street signs will say. Saracens Women and academy games aren't counted. Away games don't affect parking in NW4.</p>
 
       <h3>Concerts and other events</h3>
       <p>The council adds two other major event days a year, which won't show here. Signs on the street show the next event date, and they always come first.</p>
@@ -185,9 +190,12 @@ footer p{margin:0 0 6px}
 {
   const TZ = 'Europe/London';
   const $ = id => document.getElementById(id);
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const keyOf = d => new Intl.DateTimeFormat('en-CA', {timeZone: TZ, year:'numeric', month:'2-digit', day:'2-digit'}).format(d);
-  const hourNow = () => Number(new Intl.DateTimeFormat('en-GB', {timeZone: TZ, hour:'2-digit', hourCycle:'h23'}).format(new Date()));
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // London date as yyyy-mm-dd. Built from parts, because older iPhones format whole dates differently.
+  const partsFmt = new Intl.DateTimeFormat('en-GB', {timeZone: TZ, year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', hour12:false});
+  const parts = d => { const o = {}; partsFmt.formatToParts(d).forEach(p => { o[p.type] = p.value; }); return o; };
+  const keyOf = d => { const p = parts(d); return p.year + '-' + p.month + '-' + p.day; };
+  const hourNow = () => Number(parts(new Date()).hour) % 24;
   const fmtDay = (d, opts) => d.toLocaleDateString('en-GB', {timeZone: TZ, ...opts});
   const fmtTime = d => d.toLocaleTimeString('en-GB', {timeZone: TZ, hour:'numeric', minute:'2-digit', hour12:true}).replace(':00','').replace(/\s/g,'').toLowerCase();
   const dateFromKey = k => { const [y,m,d] = k.split('-').map(Number); return new Date(Date.UTC(y, m-1, d, 12)); };
@@ -201,14 +209,14 @@ footer p{margin:0 0 6px}
 
   const isSarries = n => /^saracens/i.test(n || '');
   const atStoneX = f => isSarries(f.home) && (/stonex/i.test(f.venue) || f.venue.toUpperCase() === 'HOME');
-  const sideName = n => /women/i.test(n) ? 'Saracens Women' : 'Saracens Men';
-  const team = n => /women/i.test(n) ? 'Women' : 'Men';
+  const sideName = n => /women/i.test(n) ? 'Saracens Women' : /academy/i.test(n) ? 'Saracens Academy' : 'Saracens Men';
 
   let byDay = {}, homeGames = [], tbc = [], loaded = false;
   let todayKey = keyOf(new Date()), selKey = todayKey, viewY, viewM;
 
   const homeOn = k => (byDay[k] || []).find(f => f.home_game);
-  const awayOn = k => (byDay[k] || []).find(f => !f.home_game && !f.academy);
+  const otherHomeOn = k => (byDay[k] || []).find(f => f.other_home);
+  const awayOn = k => (byDay[k] || []).find(f => !f.at_stonex && !/academy/i.test(f.home + f.away));
 
   function dayName(k) {
     const d = dateFromKey(k);
@@ -226,13 +234,15 @@ footer p{margin:0 0 6px}
       $('a-icon').innerHTML = ICON.no;
       $('a-word').textContent = 'NO';
       $('a-line').textContent = 'No parking 1pm to 6pm';
-      $('a-why').textContent = `${sideName(home.home)} home game, kick-off ${fmtTime(new Date(home.t*1000))}`;
+      $('a-why').textContent = 'Saracens Men home game, kick-off ' + fmtTime(new Date(home.t*1000));
     } else {
       $('answer').className = 'yes';
       $('a-icon').innerHTML = ICON.yes;
       $('a-word').textContent = 'YES';
       $('a-line').textContent = isToday ? 'You can park today' : 'You can park';
+      const other = otherHomeOn(selKey);
       $('a-why').textContent = home ? 'The match day restrictions ended at 6pm.'
+        : other ? 'Only a ' + sideName(other.home) + ' game at StoneX, which isn\'t counted.'
         : awayOn(selKey) ? 'Saracens are playing away.' : 'No home game.';
     }
   }
@@ -268,15 +278,16 @@ footer p{margin:0 0 6px}
     const rows = homeGames.filter(f => keyOf(new Date(f.t*1000)) >= todayKey);
     $('list').innerHTML = (rows.map(f => {
       const d = new Date(f.t*1000);
-      return `<li><b>${esc(fmtDay(d, {weekday:'short', day:'numeric', month:'short'}))}</b><span>${esc(team(f.home))} v ${esc(f.away)}, ${esc(fmtTime(d))}</span></li>`;
-    }).join('') + tbc.map(f => `<li><b>Date TBC</b><span>${esc(team(f.home))} v ${esc(f.away)}</span></li>`).join('')) || '<li>None listed yet</li>';
+      return `<li><b>${esc(fmtDay(d, {weekday:'short', day:'numeric', month:'short'}))}</b><span>v ${esc(f.away)}, ${esc(fmtTime(d))}</span></li>`;
+    }).join('') + tbc.map(f => `<li><b>Date TBC</b><span>v ${esc(f.away)}</span></li>`).join('')) || '<li>None listed yet</li>';
   }
 
   function render() { renderAnswer(); renderNext(); renderCal(); }
   function setView(k) { const d = dateFromKey(k); viewY = d.getUTCFullYear(); viewM = d.getUTCMonth(); }
   function select(k, opts = {}) {
     selKey = k; setView(k); render();
-    if (opts.focus) $('cal').querySelector(`[data-k="${k}"]`)?.focus();
+    const btn = $('cal').querySelector('[data-k="' + k + '"]');
+    if (opts.focus && btn) btn.focus();
     // on a phone the answer is above the calendar: bring it into view
     if (opts.reveal && $('answer').getBoundingClientRect().top < 0) $('answer').scrollIntoView({behavior:'smooth'});
   }
@@ -325,11 +336,14 @@ footer p{margin:0 0 6px}
   fetch('fixtures.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
     for (const f of data.fixtures) {
       f.home = (f.home || '').trim(); f.away = (f.away || '').trim(); f.venue = (f.venue || '').trim();
-      // no-parking days: Saracens Men and Women home games; academy games don't count
-      f.academy = /academy/i.test(f.home) || /academy/i.test(f.away);
-      f.home_game = atStoneX(f) && !f.academy;
+      // no-parking days: Saracens Men home games only; women's and academy games don't count
+      f.at_stonex = atStoneX(f);
+      f.home_game = f.at_stonex && /^saracens men$/i.test(f.home);
+      f.other_home = f.at_stonex && !f.home_game;
       if (!f.t) { if (f.home_game) tbc.push(f); continue; }
-      (byDay[keyOf(new Date(f.t*1000))] ||= []).push(f);
+      const k = keyOf(new Date(f.t*1000));
+      if (!byDay[k]) byDay[k] = [];
+      byDay[k].push(f);
       if (f.home_game) homeGames.push(f);
     }
     homeGames.sort((a,b) => a.t - b.t);
